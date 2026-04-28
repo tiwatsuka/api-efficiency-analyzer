@@ -1,0 +1,39 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build/distribution artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Editor/OS noise
+.DS_Store
+.vscode/
+.idea/
+
+# Local runtime/output data
+*.log
+*.tmp
+*.swp
+
+# Analyzer generated outputs (keep real input fixtures separately)
+*_profile.json
+report.json
+metrics.json
+cycles.csv
